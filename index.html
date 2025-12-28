@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DRUM PAD</title>
+  <link rel="stylesheet" href="custom.css">
+</head>
+<body>
+
+
+
+
+  <h1>DRUM PAD</h1>
+    <div class="panel">
+        <div class="grid" id="pads">
+
+            <div class="key" data-key="65">A <small>CLAP</small></div>
+            <audio data-key="65" src="sounds/brazillian-funk-bass-stab_C_major.wav"></audio>
+
+            <div class="key" data-key="90">Z <small>HIHAT</small></div>
+            <audio data-key="90" src="sounds/muffled-techno-kicks-dry-short_G.wav"></audio>
+
+            <div class="key" data-key="69">E <small>KICK</small></div>
+            <audio data-key="69" src="sounds/lo-fi-snare-dry-short_D_major.wav"></audio>
+
+            <div class="key" data-key="81">Q <small>OPENHAT</small></div>
+            <audio data-key="81" src="sounds/atmospheric-drums-443147 (1).mp3"></audio>
+
+            <div class="key" data-key="83">S <small>SNARE</small></div>
+            <audio data-key="83" src="sounds/typical-trap-loop-140bpm-129880.mp3"></audio>
+
+            <div class="key" data-key="68">D <small>RIDE</small></div>
+            <audio data-key="68" src="sounds/techno-hi-hat-closed-dry-short.wav"></audio>
+
+            <div class="key" data-key="87">W <small>SNARE 2</small></div>
+            <audio data-key="87" src="sounds/tense-drum-loop-450461.mp3"></audio>
+
+            <div class="key" data-key="88">X <small>TOM</small></div>
+            <audio data-key="88" src="sounds/drum-beat-02-36276.mp3"></audio>
+
+            <div class="key" data-key="67">C <small>TINK</small></div>
+            <audio data-key="67" src="sounds/royal-marines-drums-37061.mp3"></audio>
+           
+
+            <div class="full  key">
+                <button id="beatbox" class="btn" onclick="beatBox()">BEATBOX</button>
+                
+            </div>
+
+        </div>
+    </div>
+
+    
+</div>
+   
+<script src="main.js"></script>
+
+
+  </body>
+</html>
